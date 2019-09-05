@@ -3,7 +3,10 @@
 
 **Q: I have more users, how can i sync only my profile?**  
 **A:** Create a new condition on notification agent script Settings: `Script Settings` > `Conditions`  
-`User` | `is` | `<username>`
+`User` | `is` | `<user>`  
+
+**Note:** If you haven't set a _Friendly Name_ use **User Email** for the condition  
+See [Custom Notification Conditions](https://github.com/Tautulli/Tautulli-Wiki/wiki/Custom-Notification-Conditions)
 
 **Q: What's the difference of this script and the plugin or other Trakt.tv scrobbler?**  
 **A:** The plugin **[Plex-Trakt-Scrobbler](https://github.com/trakt/Plex-Trakt-Scrobbler)** is unmaintained and no longer works on ARM, and soon can stop working on all systems.  
