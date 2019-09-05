@@ -8,6 +8,12 @@
 **Note:** If you haven't set a _Friendly Name_ use **User Email** for the condition  
 See [Custom Notification Conditions](https://github.com/Tautulli/Tautulli-Wiki/wiki/Custom-Notification-Conditions)
 
+**Q: Can i pull my watch history from Trakt.tv to Tautulli?**  
+**A:** No, _tautulli2trakt_ only syncs one way (Tautulli to Trakt.tv)
+
+**Q: Can i push all my Tautulli watch history to Trakt.tv?**  
+**A:** No, only when triggered by Tautulli Notification Agent.
+
 **Q: What's the difference of this script and the plugin or other Trakt.tv scrobbler?**  
 **A:** The plugin **[Plex-Trakt-Scrobbler](https://github.com/trakt/Plex-Trakt-Scrobbler)** is unmaintained and no longer works on ARM, and soon can stop working on all systems.  
 [**Plaxt**](https://plaxt.astandke.com/) (and similar) requires webhooks, only available to Plex Pass users.
