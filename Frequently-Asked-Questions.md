@@ -1,4 +1,4 @@
-##### Q: Can i use this script on Docker? 
+#### Q: Can i use this script on Docker? 
 **A:** For now only works with containers with `jq` installed like [linuxserver/tautulli](https://hub.docker.com/r/linuxserver/tautulli).
 
 #### Q: I have more users, how can i sync only my profile?  
